@@ -990,5 +990,27 @@
         "ANOV"
       ]
     }
+  ],
+  "basePackages": [
+    {
+      "id": "sddt-152p-full",
+      "kind": "full-152p",
+      "version": "1.52-P",
+      "displayName": "SDDT 1.52-P 完整底包升级包",
+      "asset": "sddt-152p-clean-update.zip",
+      "release": "option",
+      "size": 214493960,
+      "sha256": "f32a7af8bea7704deec1bfaee258b6438d12634255c5b1b8481dd023dec4ebd4"
+    },
+    {
+      "id": "sddt-152p-dll",
+      "kind": "dll-repair",
+      "version": "1.52-P",
+      "displayName": "SDDT 1.52-P 干净核心 DLL 修复包",
+      "asset": "sddt-152p-clean-dll-repair.zip",
+      "release": "option",
+      "size": 2173217,
+      "sha256": "134fe00cf85098b26016973456f8cd3e87cae3b4044be16f3799cfb700b4d4b7"
+    }
   ]
 }
