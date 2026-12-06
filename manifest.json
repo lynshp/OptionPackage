@@ -1006,7 +1006,7 @@
       "id": "sddt-152p-dll",
       "kind": "dll-repair",
       "version": "1.52-P",
-      "displayName": "SDDT 1.52-P 干净核心 DLL 修复包",
+      "displayName": "SDDT 1.52-P 纯净核心 DLL 修复包",
       "asset": "sddt-152p-clean-dll-repair.zip",
       "release": "option",
       "size": 2173217,
