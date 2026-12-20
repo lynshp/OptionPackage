@@ -1006,6 +1006,23 @@
         "ANAT",
         "ANOV"
       ]
+    },
+    {
+      "id": "160d-261219-r2",
+      "displayName": "ONGEKI 1.60-D (261219-r2 差量更新)",
+      "revision": "261219-r2",
+      "baseRevision": "160d-20261110",
+      "delta": true,
+      "asset": "ongeki-160d-261219-r2-delta-from-20261110.zip",
+      "release": "option",
+      "size": 184495438,
+      "sha256": "a09f2812c47a4654175e4ff96da63264922ec8e453a236db490f3c0e489e15bd",
+      "updatedOptions": [
+        "ACHP",
+        "AIME",
+        "ANAT",
+        "ANOV"
+      ]
     }
   ],
   "basePackages": [
